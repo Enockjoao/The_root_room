@@ -1,0 +1,29 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 py-0">
+  <div class="container-fluid">
+    <%= link_to root_path, class: "navbar-brand fw-bold text-uppercase pt-0 m-0" do %>
+      <%= image_tag "white_logo.png", alt: "The Root Room Logo", class: "navbar-logo" %>
+    <% end %>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <%= link_to "Home", root_path, class: "nav-link #{current_page?(root_path) ? 'active' : ''} text-uppercase fw-semibold" %>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link text-uppercase fw-semibold smooth-scroll">About</a>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Mysteries", mysteries_path, class: "nav-link #{current_page?(mysteries_path) ? 'active' : ''} text-uppercase fw-semibold" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Contact", "#", class: "nav-link text-uppercase fw-semibold" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Sales", sales_path, class: "nav-link #{current_page?(sales_path) ? 'active' : ''} text-uppercase fw-semibold" %>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

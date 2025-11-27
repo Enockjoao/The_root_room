@@ -1,0 +1,17 @@
+<%= render 'shared/navbar' %>
+
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Mysteries" %>
+
+
+<div id="mysteries">
+  <% @mysteries.each do |mystery| %>
+    <%= render mystery %>
+    <p>
+      <%= link_to "Show this mystery", mystery %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New mystery", new_mystery_path %>

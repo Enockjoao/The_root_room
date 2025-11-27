@@ -1,0 +1,43 @@
+<%= render 'shared/navbar' %>
+
+<!-- Sales Page Theme -->
+<div class="sales-page">
+  <div class="sales-overlay"></div>
+  
+  <div class="container sales-content">
+    <!-- Page Header -->
+    <div class="sales-header">
+      <h1 class="page-title">Literary Collection</h1>
+      <p class="page-subtitle">Discover mysteries waiting to be unveiled</p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="results-info">
+        <i class="bi bi-book"></i>
+        <span><%= @books.total_count %> obras encontradas</span>
+      </div>
+      <div class="sort-options">
+        <label for="sort">Ordenar por:</label>
+        <select id="sort" class="form-select form-select-sm">
+          <option>Mais relevantes</option>
+          <option>Menor preço</option>
+          <option>Maior preço</option>
+          <option>A-Z</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Books Grid -->
+    <div class="books-grid">
+      <!-- Seus livros aqui -->
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination-container">
+      <%= paginate @books %>
+    </div>
+  </div>
+</div>
+
+<%= render 'shared/footer' %>

@@ -1,0 +1,379 @@
+// Hero Section
+
+.hero-section {
+
+  background-color: #1a1a1a;
+  min-height: 100vh;
+  position: relative;
+  padding-top: 200px;
+  display: block;
+  margin-bottom: 0;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+
+  .background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.5) 0%,
+      rgba(0, 40, 20, 0.6) 50%,
+      rgba(0, 0, 0, 0.7) 100%
+    );
+    z-index: 2;
+    pointer-events: none;
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 50;
+  pointer-events: auto;
+}
+
+.hero-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  text-shadow: 
+    2px 2px 4px rgba(0, 0, 0, 0.8),
+    0 0 20px rgba(100, 150, 100, 0.3);
+  line-height: 1.3;
+  letter-spacing: 3px;
+}
+
+// Buttons
+.btn-custom {
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  transition: all 0.3s ease;
+  min-width: 200px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  pointer-events: auto;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4a574 0%, #c9984d 100%);
+  color: #2d2416;
+
+  &:hover {
+    background: linear-gradient(135deg, #e6b786 0%, #dba95f 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 165, 116, 0.4);
+    color: #2d2416;
+  }
+}
+
+.btn-burgundy {
+  background: linear-gradient(135deg, #6b2735 0%, #4a1923 100%);
+  color: #ffffff;
+
+  &:hover {
+    background: linear-gradient(135deg, #7d2f3f 0%, #5c1f2b 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(107, 39, 53, 0.4);
+    color: #ffffff;
+  }
+}
+
+// About Section - Tema Mistério
+.about-section {
+  margin-bottom: 0 !important;
+  padding-bottom: 80px !important;
+  background: linear-gradient(135deg, #0a1208 0%, #1a2615 50%, #0d1b0d 100%);
+  position: relative;
+  overflow: hidden;
+  display: block;
+  margin-bottom: 0;
+  
+  // Padrão de textura
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 35px,
+        rgba(100, 150, 100, 0.03) 35px,
+        rgba(100, 150, 100, 0.03) 70px
+      );
+    z-index: 0;
+  }
+  
+  // Névoa misteriosa animada
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(to top, rgba(0, 40, 20, 0.4), transparent);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .container {
+    position: center;
+    z-index: 1;
+    
+  }
+}
+
+.about-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #d4a574;
+  text-shadow: 
+    2px 2px 4px rgba(0, 0, 0, 0.9),
+    0 0 20px rgba(100, 150, 100, 0.3);
+  letter-spacing: 3px;
+  border-bottom: 3px solid rgba(100, 150, 100, 0.3);
+  padding-bottom: 15px;
+  margin-bottom: 30px !important;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  
+  strong {
+    color: #c9984d;
+    font-weight: 600;
+  }
+}
+
+.about-features {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid rgba(100, 150, 100, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+.feature-item {
+  transition: transform 0.3s ease;
+  
+  &:hover {
+    transform: translateX(10px);
+    
+    .feature-icon {
+      color: #c9984d !important;
+    }
+  }
+}
+
+.feature-icon {
+  font-size: 2rem;
+  transition: color 0.3s ease;
+  text-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+}
+
+// Card de missão com tema dark mystery
+.about-image-wrapper {
+  position: relative;
+  
+  // Brilho misterioso ao redor do card
+  &::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    background: radial-gradient(
+      circle at center,
+      rgba(100, 150, 100, 0.1) 0%,
+      transparent 70%
+    );
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.about-card {
+  position: relative;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0d1b0d 100%) !important;
+  border: 2px solid rgba(100, 150, 100, 0.4) !important;
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23648c64' fill-opacity='0.05' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    border-radius: inherit;
+    pointer-events: none;
+  }
+  
+  &:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(100, 150, 100, 0.7) !important;
+    box-shadow: 
+      0 20px 50px rgba(0, 0, 0, 0.9),
+      0 0 30px rgba(100, 150, 100, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  
+  h3 {
+    color: #c9984d !important;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    text-shadow: 
+      2px 2px 4px rgba(0, 0, 0, 0.8),
+      0 0 15px rgba(201, 152, 77, 0.3);
+    letter-spacing: 2px;
+    border-bottom: 2px solid rgba(100, 150, 100, 0.3);
+    padding-bottom: 15px;
+  }
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-top: 30px;
+}
+
+.stat-item {
+  position: relative;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  border: 1px solid rgba(100, 150, 100, 0.2);
+  transition: all 0.3s ease;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, transparent, rgba(100, 150, 100, 0.1), transparent);
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+  }
+  
+  &:hover {
+    transform: translateY(-5px);
+    border-color: rgba(100, 150, 100, 0.5);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    
+    &::before {
+      opacity: 1;
+    }
+    
+    h4 {
+      color: #d4a574 !important;
+      text-shadow: 0 0 20px rgba(212, 165, 116, 0.5);
+    }
+  }
+  
+  h4 {
+    color: #c9984d !important;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    transition: all 0.3s ease;
+  }
+  
+  p {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+  }
+}
+
+// Responsividade
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 150px;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .btn-custom {
+    min-width: 180px;
+    font-size: 0.85rem;
+    padding: 0.75rem 2rem !important;
+  }
+  
+  .about-title {
+    font-size: 2rem;
+  }
+  
+  .about-text {
+    font-size: 1rem;
+  }
+  
+  .about-features {
+    padding: 20px;
+  }
+  
+  .stats-grid {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding-top: 120px;
+  }
+  
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .btn-custom {
+    min-width: 160px;
+  }
+  
+  .about-title {
+    font-size: 1.75rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Scroll suave
+html {
+  scroll-behavior: smooth;
+}
+

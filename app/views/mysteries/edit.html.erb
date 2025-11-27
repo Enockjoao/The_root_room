@@ -1,0 +1,12 @@
+<% content_for :title, "Editing mystery" %>
+
+<h1>Editing mystery</h1>
+
+<%= render "form", mystery: @mystery %>
+
+<br>
+
+<div>
+  <%= link_to "Show this mystery", @mystery %> |
+  <%= link_to "Back to mysteries", mysteries_path %>
+</div>

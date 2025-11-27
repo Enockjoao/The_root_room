@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @mystery %>
+
+<div>
+  <%= link_to "Edit this mystery", edit_mystery_path(@mystery) %> |
+  <%= link_to "Back to mysteries", mysteries_path %>
+
+  <%= button_to "Destroy this mystery", @mystery, method: :delete %>
+</div>
