@@ -1,17 +1,14 @@
 <%= render 'shared/navbar' %>
 
-<!-- Sales Page Theme -->
 <div class="sales-page">
   <div class="sales-overlay"></div>
   
   <div class="container sales-content">
-    <!-- Page Header -->
     <div class="sales-header">
       <h1 class="page-title">Literary Collection</h1>
       <p class="page-subtitle">Discover mysteries waiting to be unveiled</p>
     </div>
 
-    <!-- Filter Bar -->
     <div class="filter-bar">
       <div class="results-info">
         <i class="bi bi-book"></i>
@@ -28,12 +25,50 @@
       </div>
     </div>
 
-    <!-- Books Grid -->
     <div class="books-grid">
-      <!-- Seus livros aqui -->
+      <% @books.each do |book| %>
+        <div class="product-card">
+          <div class="product-image">
+            <div class="image-placeholder">
+              <i class="bi bi-book"></i>
+            </div>
+            <% if book.status == "Amateur" %>
+              <span class="badge-amateur">Amateur</span>
+            <% end %>
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title"><%= book.title %></h3>
+            
+            <div class="product-author">
+              <i class="bi bi-person"></i>
+              <span><%= book.author %></span>
+            </div>
+
+            <p class="product-description">
+              <%= truncate(book.description, length: 80) %>
+            </p>
+
+            <div class="product-category">
+              <i class="bi bi-tag"></i>
+              <span><%= book.category %></span>
+            </div>
+
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-label">R$</span>
+                <span class="price-value"><%= number_to_currency(book.price, unit: "", precision: 2) %></span>
+              </div>
+              <%= link_to book_path(book), class: "btn-add-cart" do %>
+                <i class="bi bi-eye"></i>
+                <span>Ver detalhes</span>
+              <% end %>
+            </div>
+          </div>
+        </div>
+      <% end %>
     </div>
 
-    <!-- Pagination -->
     <div class="pagination-container">
       <%= paginate @books %>
     </div>

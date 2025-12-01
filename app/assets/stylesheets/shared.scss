@@ -1,4 +1,3 @@
-// Navbar fixa e padronizada
 nav.navbar {
   background-color: rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(10px);
@@ -49,7 +48,6 @@ nav.navbar {
   }
 }
 
-// Global Body Styles
 html, body {
   margin: 0;
   padding: 0;
@@ -63,7 +61,6 @@ body {
   flex-direction: column;
 }
 
-// Footer Shared - Tema Mystery Dark
 .site-footer {
   background: linear-gradient(135deg, #0a1208 0%, #1a2615 50%, #0d1b0d 100%);
   padding: 40px 0 25px;
@@ -74,7 +71,7 @@ body {
   width: 100%;
   overflow: hidden;
   
-  // Textura misteriosa
+
   &::before {
     content: '';
     position: absolute;
@@ -99,7 +96,7 @@ body {
   }
   
   .footer-content {
-    display: flex;
+    display: contents;
     justify-content: space-between;
     align-items: center;
     

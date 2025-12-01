@@ -1,6 +1,5 @@
 # See https://help.github.com/articles/ignoring-files for more about ignoring files.
 
-
 # Ignore bundler config.
 /.bundle
 
@@ -8,8 +7,7 @@
 /.env*
 /config/*.key
 
-
-# Ignore database config files containing credentials (OK)
+# Ignore database config files containing credentials
 /config/database.yml 
 
 # 2. Ignorar Logs e Temporários
@@ -20,21 +18,19 @@
 !/log/.keep
 !/tmp/.keep
 
-# Ignore pidfiles, mas keep the directory
-!/tmp/pids/
+# Ignore pidfiles, but keep the directory
+/tmp/pids/*
 !/tmp/pids/.keep
 
 # 3. Ignorar Storage e Assets
 
 # Ignore storage
+/storage/*
 !/storage/.keep
 /tmp/storage/*
-!/tmp/storage/
 !/tmp/storage/.keep
 
 /public/assets
-
-
 
 # 4. Adições Recomendadas
 
@@ -47,7 +43,10 @@ Thumbs.db
 /db/*.sqlite3
 /db/*.sqlite3-journal
 
-# Arquivos de Build/Compilação e Node.js (se você usa JavaScript moderno)
+# Arquivos de Build/Compilação e Node.js
 /node_modules
 /public/packs
 /public/vite
+
+# Ignore master key for decrypting credentials
+/config/master.key

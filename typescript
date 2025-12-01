@@ -1,0 +1,196 @@
+Script started on 2025-11-26 21:54:01-03:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="254" LINES="66"]
+The Root Room project
+30 minutes ago
+spec
+The Root Room project
+30 minutes ago
+storage
+The Root Room project
+30 minutes ago
+test
+The Root Room project
+30 minutes ago
+tmp
+The Root Room project
+30 minutes ago
+vendor
+The Root Room project
+30 minutes ago
+.dockerignore
+The Root Room project
+30 minutes ago
+.gitattributes
+The Root Room project
+30 minutes ago
+.gitignore
+The Root Room project
+30 minutes ago
+.rubocop.yml
+The Root Room project
+30 minutes ago
+.ruby-version
+The Root Room project
+30 minutes ago
+Dockerfile
+The Root Room project
+30 minutes ago
+Gemfile
+The Root Room project
+30 minutes ago
+Gemfile.lock
+The Root Room project
+30 minutes ago
+README.md
+Initial commit
+2 weeks ago
+Rakefile
+The Root Room project
+30 minutes ago
+config.ru
+The Root Room project
+30 minutes ago[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ spec
+[?2004lCommand 'spec' not found, did you mean:
+  command 'spew' from deb spew (1.0.8-1.1)
+  command 'spc' from deb supercat (0.5.7-1)
+  command 'rspec' from deb ruby-rspec-core (3.12.0c0e1m1s0-1)
+  command 'sec' from deb sec (2.9.2-1)
+  command 'spek' from deb spek (0.8.5+dfsg-3build1)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ storage
+[?2004lstorage: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ test
+[?2004l[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ tmp
+[?2004lCommand 'tmp' not found, but there are 16 similar ones.
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ vendor
+[?2004lvendor: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ .dockerignore
+[?2004l.dockerignore: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ .gitattributes
+[?2004l.gitattributes: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ .gitignore
+[?2004l.gitignore: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ .rubocop.yml
+[?2004l.rubocop.yml: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ .ruby-version
+[?2004l.ruby-version: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ Dockerfile
+[?2004lDockerfile: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ Gemfile
+[?2004lGemfile: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'he' from deb node-he (1.2.0-4)
+  command 'the' from deb the (3.3~rc1-3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ Gemfile.lock
+[?2004lGemfile.lock: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 30 minutes ago
+[?2004l30: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ README.md
+[?2004lREADME.md: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ Initial commit
+[?2004lInitial: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ 2 weeks ago
+[?2004l2: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ Rakefile
+[?2004lRakefile: command not found
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ The Root Room project
+[?2004lCommand 'The' not found, did you mean:
+  command 'the' from deb the (3.3~rc1-3.2)
+  command 'he' from deb node-he (1.2.0-4)
+Try: sudo apt install <deb name>
+^Z
+[1]+  Stopped                 The Root Room project
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;enock@Enock: ~/Documentos/projetos/the_root_room[01;32menock@Enock[00m:[01;34m~/Documentos/projetos/the_root_room[00m$ ^C[?2004l[?2004h[?2004l
